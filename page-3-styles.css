@@ -148,8 +148,7 @@ a, .button {
 
 
 @media print {
-     body {-webkit-print-color-adjust: exact;}
-  @page { size: auto; }
+  @page { width: 8.5in; height: 11in; margin: 0; }
 
   html {
     width: 8.5in !important;
@@ -158,21 +157,18 @@ a, .button {
     color: #000 !important;
     background: #fff !important;
     overflow: visible !important;
+    margin: 0.25in;
   }
-
-  
 
   body {
     content: "";
     display: block !important;
     position: static !important;
-    width: 7.5in !important;
+    width: 8.5in !important;
     color: #000 !important;
     background: #fff !important;
-    top: 1in;
-    bottom: 1in;
-    left: 1in;
-    right: 1in;
+    margin-top: 0.25in;
+    margin-bottom: 0.25in;
   }
 
 h3, p, h6, .unselect, a{
@@ -180,27 +176,21 @@ h3, p, h6, .unselect, a{
 }
 
 h3 {
-    font-size: 32px;
-    line-height: 32px;
-    margin-top: 0;
-    margin-bottom: 0;
-    margin-left: 0;
+    font-size: 24px;
+    line-height: 24px;
 }
 
 h6 {
-    font-size: 16px;
-    line-height: 16px;
-    margin-top: 12px;
-    margin-bottom: 0;
-    margin-left: 0;
+    font-size: 12px;
+    line-height: 12px;
+    margin-top: 6px;
 }
 
 p {
-    font-size: 28px;
-    line-height: 32px;
+    font-size: 15px;
+    line-height: 24px;
     margin-top: 12px;
     margin-bottom: 12px;
-    margin-left: 0;
 }
 
 .clickable {
@@ -214,6 +204,8 @@ a {
 .unselect {
     width: 50%;
     height: 50%;
+    position: relative;
+    margin-bottom: 0;
+    margin-left: 0.75in;
 }
-
 }

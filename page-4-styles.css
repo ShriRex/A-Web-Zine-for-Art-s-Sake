@@ -1,38 +1,53 @@
 html {
   font-family: "Noto Sans", sans-serif;
+  scroll-behavior: smooth;
+  scrollbar-gutter: hidden;
+}
+
+::-webkit-scrollbar {
+    width: 0;
 }
 
 body {
-    background-color: black;
-    margin: 10%;
+    background-color: blue;
+    margin: 0;
 }
 
+
 h3{
-    font-family: "Noto Sans", sans-serif;
-    font-size: 1lh;
-    line-height: 1.5lh;
+    font-family: "Rethink Sans", sans-serif;
+    font-size: 14vmin;
+    line-height: 14vmin;
     vertical-align: top;
     color: aliceblue;
+    overflow: visible;
+    margin-left: 10%;
+    margin-top: 10%;
+
 }
 
 h6{
-    font-family: "Noto Sans", sans-serif;
-    font-size: 0.5lh;
-    font-weight: 200;
+    font-family: "Rethink Sans", sans-serif;
+    font-size: 4.5vmin;
     font-style: italic;
-    line-height: 0.5lh;
+    line-height: 5.75vmin;
+    font-weight: 200;
     vertical-align: top;
     color: aliceblue;
-    margin-top: -1lh;
+    margin-top: -12vmin;
+    margin-left: 10%;
+
 }
 
 p {
     color: white;
-    font-family: "Noto Sans", sans-serif;
-    font-size: 0.75lh;
-    line-height: 1lh;
+    font-family: "Rethink Sans", sans-serif;
+    font-size: 8.25vmin;
+    line-height: 10vmin;
     vertical-align: middle;
     letter-spacing: 0.01lh;
+    margin: 10%;
+    hyphens: manual;
 }
 
 .unselect {
@@ -52,45 +67,88 @@ p {
   text-decoration: underline;
 }
 
-
 .head {
     cursor: ew-resize;
     color: yellow;
 }
 
 .gender {
+     font-family: "Averia Libre";
+     font-style: italic;
     cursor: progress;
     color: greenyellow;
 }
 
 .language {
+    font-family: "Bricolage Grotesque", "Tiro Bangla", "Akaya Telivigala", "Anek Kannada", "Amita", sans-serif;
     cursor: help;
     color: magenta;
 }
 
 .creativity {
+    font-family: "Codystar", sans-serif;
     cursor: context-menu;
-    color: aqua;
+    color: rgb(0, 255, 229);
 }
 
 #greeting:hover {
-    text-decoration: underline;
+    text-decoration-line: line-through;
 }
 
 
 .unselect {
-    display: inline-block;
+    position: sticky;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    z-index: 10;
+    display: inline-flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  flex-flow: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+}
+
+.navoption {
+    width: 100%;
+}
+
+#title {
+    background-color: yellow;
+}
+
+#page {
+    background-color: magenta;
+}
+
+#citations {
+    background-color: greenyellow;
+}
+
+#print, #reset {
+    background-color: rgb(0, 255, 229);
+}
+
+button {
+    background: none;
 }
 
 a, .button {
-    text-decoration: none;
+    font-family: "Rethink Sans", sans-serif;
+    font-size: 1.75vmin;
     color: blue;
+    line-height: 3vmin;
+    text-align: center;
+    text-decoration: none;
     cursor: copy;
 }
 
 
 @media print {
-  @page { size: 80mm auto; margin: 20%; }
+  @page { width: 8.5in; height: 11in; margin: 0; }
 
   html {
     width: 8.5in !important;
@@ -99,39 +157,56 @@ a, .button {
     color: #000 !important;
     background: #fff !important;
     overflow: visible !important;
+    margin: 0.25in;
   }
 
   body {
+    content: "";
     display: block !important;
     position: static !important;
-    width: 7in !important;
-    margin: 10%  !important;
+    width: 8.5in !important;
     color: #000 !important;
     background: #fff !important;
-    font-size: 12px !important;
+    margin-top: 0.25in;
+    margin-bottom: 0.25in;
   }
 
-h3, p, .unselect, a{
+h3, p, h6, .unselect, a{
     color: #000;
+}
+
+h3 {
+    font-size: 24px;
+    line-height: 24px;
+}
+
+h6 {
+    font-size: 12px;
+    line-height: 12px;
+    margin-top: 6px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 24px;
+    margin-top: 12px;
+    margin-bottom: 12px;
 }
 
 .clickable {
     color: #000;
 }
 
-.creativity {
-    text-decoration: underline;
-    text-decoration-style: wavy;
+a {
+    font-size: 12px;
 }
 
-.gender {
-    text-decoration: underline;
-    text-decoration-style: dashed;
+.unselect {
+    width: 50%;
+    height: 50%;
+    position: relative;
+    margin-bottom: 0;
+    margin-left: 0.75in;
 }
 
-.language {
-    text-decoration: underline;
-    text-decoration-style: dotted;
 }
-}
-
