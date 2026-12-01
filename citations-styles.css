@@ -35,25 +35,17 @@ h3{
     font-size: 4.5vmin;
     line-height: 5.5vmin;
     font-weight: 200;
-
 }
 
 
 h6{
     font-family: "Rethink Sans", sans-serif;
+    font-weight: 200;
     font-style: italic;
     vertical-align: top;
     color: aliceblue;
     margin-left: 10%;
     margin-right: 10%;
-    margin-top: -5vmin;
-
-}
-
-.items a{
-    color: rgb(0, 255, 229);
-    font-size: 3.5vmin;
-    line-height: 5vmin;
 }
 
 p {
@@ -63,9 +55,14 @@ p {
     line-height: 5vmin;
     vertical-align: middle;
     letter-spacing: 0.01lh;
-    hyphens: manual;
-    margin-top: -0.25vmin;
+}
 
+
+.items a{
+    color: rgb(0, 255, 229);
+    font-size: 3.5vmin;
+    line-height: 5vmin;
+    
 }
 
 a, .button {
@@ -141,7 +138,15 @@ button {
     background: none;
 }
 
-
+a, .button {
+    font-family: "Rethink Sans", sans-serif;
+    font-size: 1.75vmin;
+    color: blue;
+    line-height: 3vmin;
+    text-align: center;
+    text-decoration: none;
+    cursor: copy;
+}
 
 
 @media print {

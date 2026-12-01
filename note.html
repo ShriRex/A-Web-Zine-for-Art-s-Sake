@@ -5,7 +5,7 @@
 <title>A (Web)Zine for Art's Sake</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Akaya+Telivigala&family=Amita:wght@400;700&family=Anek+Kannada:wdth@89.7&family=Anek+Latin:wght@100..800&family=Averia+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Codystar:wght@300;400&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="note-styles.css">
 <script src=""></script>
 <style type="text/css">
@@ -15,40 +15,85 @@ BODY { cursor:url(https://www.rw-designer.com/cursor-set/next-generation-set); }
 </style>
 </head>
 <body onclick="handleClick(event)">
-    <div class="lecture" st>
-      <h3>
-        Editor/Translator's Note
+    <div class="lecture">
+      <h3 class="category">
+        Note on Discovering and Editing the Text
       </h3>
     </div>
-    <p>
-      TBA: 
-      <br>
-      Discovery of Lecture
-      <br>
-      Text editing Choices shaped by Context and Gender Interventions
-    </p>
-    <p>
-      TBA: 
-      <br>
-      Translation Choices + Guide to Languages words Translate into
-      <br>
-      Multi-Layered Translations (english to hindi/bengali/telugu/kannada + translating a book to code through html, css and js)
-    </p>
+    <h6 class="sub-category">
+      Quick Guide to Interactions
+      <p class="items">
+        <span id="greeting" class="creativity">Text in Aqua changes context to Art or (Web)Zine</span>
+        <br> 
+        <span id="greeting" class="gender">Text in Neon Green cycles through gendered terms</span>
+        <br>
+        <span id="greeting" class="language">Text in Magenta translates into its equivalent in</span> <span id="greeting" class="greeting clickable language" data-values="Telugu,/తెలుగు,">తెలుగు,</span> <span id="greeting" class="greeting clickable language" data-values="Hindi,/हिंदी,">हिंदी,</span> <span id="greeting" class="greeting clickable language" data-values="Bangla,/বাংলা,">বাংলা,</span> <span id="greeting" class="greeting clickable language" data-values="and Kannada./ and ಕನ್ನಡ."> and ಕನ್ನಡ.</span> 
+      </p>
+    </h6>
+     <h6 class="sub-category">
+      Part A / Discovering the Text
+      <p class="items">
+        In December of 2024, I was browsing through the used-book stacks at <a href="https://www.blossombookhouse.in/products" target="_blank">
+        Blossoms Book Store</a> in Bangalore when I came across a copy of <a href="https://en.wikisource.org/wiki/Personality_(Tagore)" target="_blank">
+        'Personality'</a>, a collection of lectures <a href="https://en.wikipedia.org/wiki/Rabindranath_Tagore#" target="_blank">
+        Rabindranath Tagore</a> delivered in America. I didn't think twice before getting it and was curious about the content of the lectures. 
+        <br>
+        <br>
+        The book was published in 1917. My book was a 1945 reprint, is the ‘Indian Edition’, and was specifically made for circulation in India, Burma (present-day Myanmar) and Ceylon (present-day Sri Lanka). The latter two countries changed their names in <a href="https://www.jagranjosh.com/general-knowledge/old-name-of-sri-lanka-1820005379-1" target="_blank">1989</a> and <a href="https://www.myanmarimmigration.org/faq/why-was-burma-changed-to-myanmar" target="_blank">1972</a>, respectively, as their previous names were given to them by colonisers (English and/or Dutch), and they changed their names to reclaim the autonomy of their national identity. The book was published through <a href="https://en.wikipedia.org/wiki/Macmillan_Publishers" target="_blank">
+        Macmillan and Co. Limited</a>, which had locations in Madras (present-day Chennai), Calcutta (present-day Kolkata) and Bombay (present-day Mumbai). These Indian cities changed their names in <a href="https://www.livechennai.com/detailnews.asp?newsid=82413" target="_blank">1996</a>, <a href="https://www.npr.org/sections/goatsandsoda/2016/09/02/492447039/tk" target="_blank">2001</a>, and <a href="https://theculturetrip.com/asia/india/articles/the-history-of-how-bombay-became-mumbai-in-1-minute" target="_blank">1995</a>, respectively, for similar reasons: moving away from names christened to them by colonisers (English and/or Portuguese).  The book is dedicated to <a href="https://www.livehistoryindia.com/story/people/c-f-andrews" target="_blank">C. F. Andrews</a>, a British missionary who advocated for India’s freedom during his lifetime. 
+        <br>
+        <br>
+        Besides this information, I do not have any context for the lectures. They were delivered during his <a href="https://indiacurrents.com/on-tagores-trails-in-america/" target="_blank">tour of America</a> in 1916-17. The public domain source for the text comprises <a href="https://en.wikisource.org/wiki/Personality_(Tagore)" target="_blank">
+        photo plates</a> of Tagore in California and Colorado. University of Illinois-Urbana, Champaign has an <a href="https://tagorefestival.web.illinois.edu/" target="_blank">annual festival</a>
+        to celebrate his visits to the campus in early 20th century. However, I was unable to find clear information regarding all stops Tagore made during this tour, how many lectures he was giving at each stop, who the audience was for these lectures and how these lectures were recorded and/or transcribed for publication. I am yet to find answers to these questions. 
+      </p>
+     </h6>
+    <h6 class="sub-category">
+      Part B / Editing the Text
+      <p class="items">
+        Of the lectures comprised in this book, I was captivated the most by the first lecture, which also serves as text for this (web)zine, which is titled
+        <a href="https://en.wikisource.org/wiki/Personality_(Tagore)/Chapter_1" target="_blank">
+        'What is Art?'</a> I was drawn to his explorations of the conditions required to make art as well as the connection needed to meaningfully explore ideas through art. Since reading it, I wished to create a digital publication, experimentally typesetting the text and, in some capacity, allowing for a deeper engagement with it. Almost 2 years later, I was able to revisit this lecture and my idea for my final assignment, resulting in this webzine. 
+        <br>
+        <br>
+        I built on my original idea of experimentally typesetting the text by introducing interventions that expand the possibilities of meaning that can be discerned from the original. In total, there are 3 interventions—context, gender and language—that the user has the ability to interact with. 
+        <br>
+        <br>
+        For the first intervention of context <span id="greeting" class="creativity">(re: aqua colour)</span>, the words toggle between 'Art' and '(Web)Zine', allowing the user to change the 'context' of the lecture, thereby updating it to create a philosophical text for (web)zines. This intervention comes from personal reflections on what constitutes ‘art’ and what it means to make work that doesn’t fit in that definition. 
+        <br>
+        <br>
+        For the second intervention of gender <span id="greeting" class="gender">(re: neon green colour)</span>, the words cycle through pronouns/terms for men, women and gender-neutral contexts, with the default being gender-neutral. In her book, <a href="https://archive.org/details/dli.ernet.507749" target="_blank">
+        The Second Sex</a>, <a href="https://en.wikipedia.org/wiki/Simone_de_Beauvoir" target="_blank">Simone de Beauvoir</a> has said, 
+        <br>
+        <br>
+        “Man is defined as a human being and woman as a female – whenever she behaves as a human being she is said to imitate the male” 
+        <br>
+        <br>
+        and “Representation of the world, like the world itself, is the work of men; they describe it from their own point of view, which they confuse with absolute truth”; 
+        <br>
+        <br>
+        this intervention is to create a gender-neutral entry into a historical text with the ability to explore how these designations can be reassigned to change the meaning of the text or even used to make certain points redundant. 
+        <br>
+        <br>
+        For the third and final intervention of language <span id="greeting" class="language">(re: magenta colour)</span>, the words automatically translate into their equivalents in <span id="greeting" class="greeting clickable language" data-values="Telugu,/తెలుగు,">Telugu,</span> <span id="greeting" class="greeting clickable language" data-values="Hindi,/हिंदी,">Hindi,</span> <span id="greeting" class="greeting clickable language" data-values="Bangla,/বাংলা,">Bangla,</span> and <span id="greeting" class="greeting clickable language" data-values="Kannada./ಕನ್ನಡ.">Kannada.</span> I picked <span id="greeting" class="greeting clickable language" data-values="Telugu,/తెలుగు,">Telugu,</span> <span id="greeting" class="greeting clickable language" data-values="Hindi,/हिंदी,">Hindi,</span> and <span id="greeting" class="greeting clickable language" data-values="Kannada/ಕನ್ನಡ">Kannada</span> as they are languages I am familiar with and have learnt to varying degrees. I picked <span id="greeting" class="greeting clickable language" data-values="Bangla/বাংলা">Bangla</span> as it is the language Tagore wrote most of his literature in. This intervention seeks to disrupt the flow of English. Despite being uncomfortable speaking the language, I and many others feel compelled to still utilise the language in order to be 'legible' and 'understood' by a wider audience. But as Tagore says in <a href="https://en.wikisource.org/wiki/Personality_(Tagore)/Chapter_1" target="_blank">
+        this lecture,</a> "clearness is not necessarily the only, or the most important, aspect of a truth; perhaps, I can find solace in my illegibility and the parts of myself that are intranslatable. 
+      </p>
+     </h6>
 
-     <div id="b" class="unselect">
-        <button id="title" class="unselect"><a href="index.html" aria-current="false">title</a></button>
-        <button id="note"><a href="note.html" aria-current="page">editor/translator's note</a></button>
-        <button id="page-1"><a href="page-1.html" aria-current="false">page 1</a></button>
-        <button id="page-2"><a href="page-2.html" aria-current="false">page 2</a></button>
-        <button id="page-3"><a href="page-3.html" aria-current="false">page 3</a></button>
-        <button id="page-4"><a href="page-4.html" aria-current="false">page 4</a></button>
-        <button id="page-5"><a href="page-5.html" aria-current="false">page 5</a></button>
-        <button id="page-6"><a href="page-6.html" aria-current="false">page 6</a></button>
-        <button id="page-7"><a href="page-7.html" aria-current="false">page 7</a></button>
-        <button id="citations"><a href="citations.html" aria-current="false">citations</a></button>
-        <button class="printbutton" id="p" onclick="window.print()"><a href="" aria-current="false">print</a></button>
-        <button onClick="window.location.reload();" id="reset"><a href="" aria-current="false">reset</a></button>
-    </div>
+    <nav id="b" class="unselect">
+        <button id="title" class="navoption"><a href="index.html" aria-current="false">title</a></button>
+        <button id="citations" class="navoption"><a href="note.html" aria-current="page">notes</a></button>
+        <button id="page" class="navoption"><a href="page-1.html" aria-current="false">(1/7)</a></button>
+        <button id="page" class="navoption"><a href="page-2.html" aria-current="false">(2/7)</a></button>
+        <button id="page" class="navoption"><a href="page-3.html" aria-current="false">(3/7)</a></button>
+        <button id="page" class="navoption"><a href="page-4.html" aria-current="false">(4/7)</a></button>
+        <button id="page" class="navoption"><a href="page-5.html" aria-current="false">(5/7)</a></button>
+        <button id="page" class="navoption"><a href="page-6.html" aria-current="false">(6/7)</a></button>
+        <button id="page" class="navoption"><a href="page-7.html" aria-current="false">(7/7)</a></button>
+        <button id="citations" class="navoption"><a href="citations.html" aria-current="false">citations</a></button>
+        <button class="printbutton navoption" id="print" onclick="window.print()"><a href="" aria-current="false">print</a></button>
+        <button class="navoption" onClick="window.location.reload();" id="reset"><a href="" aria-current="false">reset</a></button>
+    </nav>
 
 <script>
           function handleClick(event) {
