@@ -1,4 +1,5 @@
 html {
+  font-family: "Rethink Sans", sans-serif;
   scroll-behavior: smooth;
   scrollbar-gutter: hidden;
 }
@@ -163,11 +164,11 @@ a, .button {
 }
 
 
-@page { size: US Letter landscape; 
+@page { size: US Letter portrait; 
     margin:2cm}
 
 @media print {
-@page { size: US Letter landscape; 
+@page { size: US Letter portrait; 
     margin:2cm}
 
   body {
@@ -176,7 +177,7 @@ a, .button {
     position: relative !important;
     color: #000 !important;
     background: #fff !important;
-    margin: 0mm 25mm 0mm 0mm;
+    margin: 0mm 25mm 25mm 0mm;
   }
 
 h3, p, .unselect, a{
