@@ -1,5 +1,4 @@
 html {
-  font-family: "Noto Sans", sans-serif;
   scroll-behavior: smooth;
   scrollbar-gutter: hidden;
 }
@@ -164,11 +163,11 @@ a, .button {
 }
 
 
-@page { size: US Letter portrait; 
+@page { size: US Letter landscape; 
     margin:2cm}
 
 @media print {
-@page { size: US Letter portrait; 
+@page { size: US Letter landscape; 
     margin:2cm}
 
   body {
@@ -185,28 +184,47 @@ h3, p, .unselect, a{
 }
 
 .main {
-  width: 7in;
   background-color: #fff;
   display: inline-flex;
-  flex-direction: row;
+  flex-direction: column;
   flex-wrap: wrap;
-  border: #000;
-  border-radius: 2%;
-  border-style: dotted;
+  justify-content: flex-start;
+  align-items: baseline;
+  align-content: baseline;
+  align-self: baseline;
+  margin: 1%;
 }
 
 .header {
   font-size: 16px;
-  line-height: 18px;
-  color: #000;
+    line-height: 22px;
+    margin-left: 1%;
+    margin-right: 1%;
+    margin-bottom: 1.5%;
+    margin-top: 1.5%;
+    color: #000;
 }
 
 img {
-  min-width: 2in;
+  min-width: 2.5in;
   width: auto;
   height: auto;
-  max-height: 3in;
+  max-height: 3.5in;
   filter: grayscale(100%);
+  mix-blend-mode: difference;
+  margin: 1%;
+}
+
+.clickable {
+    color: #000;
+}
+
+a {
+    font-size: 10px;
+}
+
+.unselect {
+    position: relative;
 }
 
 }
