@@ -158,13 +158,14 @@ button {
 
 a, .button {
     font-family: "Rethink Sans", sans-serif;
-    font-size: 1.5vmin;
+    font-size: 1.25vmin;
     color: blue;
     line-height: 3vmin;
     text-align: center;
     text-decoration: none;
     cursor: copy;
 }
+
 
 @page { size: US Letter portrait; 
     margin:2cm}
