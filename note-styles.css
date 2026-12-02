@@ -5,7 +5,25 @@ html {
 }
 
 ::-webkit-scrollbar {
-    width: 0;
+    width: 1.5vmin;
+    z-index: -100;
+    background-color: yellow;
+}
+
+::-webkit-scrollbar-button {
+  box-shadow: inset 1vmin 1vmin yellowgreen; 
+  border-radius: 0.5vmin;
+}
+
+::-webkit-scrollbar-track {
+  box-shadow: inset yellowgreen; 
+  border-radius: 0.5vmin;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+box-shadow: inset yellowgreen; 
+  background: magenta; 
 }
 
 body {
@@ -52,6 +70,7 @@ p {
     font-family: "Rethink Sans", sans-serif;
     font-size: 3.5vmin;
     line-height: 5vmin;
+    font-style: normal;
     vertical-align: middle;
     letter-spacing: 0.01lh;
         font-weight: 400;
@@ -68,7 +87,7 @@ p {
 
 a, .button {
     font-family: "Rethink Sans", sans-serif;
-    font-size: 1.75vmin;
+    font-size: 1.5vmin;
     color: blue;
     line-height: 3vmin;
     text-align: center;
@@ -92,6 +111,8 @@ a, .button {
 [aria-current]:not([aria-current="false"]) {
   font-weight: bold;
   text-decoration: underline;
+  text-decoration-style: wavy;  
+  letter-spacing: 0.01lh;
 }
 
 .gender {
@@ -167,66 +188,69 @@ a, .button {
 }
 
 
-@media print {
-  @page { width: 8.5in; height: 11in; margin: 0; }
+@page { size: US Letter portrait; 
+    margin:2cm}
 
-  html {
-    width: 8.5in !important;
-    height: auto !important;
-    display: block !important;
-    color: #000 !important;
-    background: #fff !important;
-    overflow: visible !important;
-    margin: 0.25in;
-  }
+@media print {
+@page { size: US Letter portrait; 
+    margin:2cm}
 
   body {
     content: "";
-    display: block !important;
-    position: static !important;
-    width: 8.5in !important;
+    display: contents !important;
+    position: relative !important;
     color: #000 !important;
     background: #fff !important;
-    margin-top: 0.25in;
-    margin-bottom: 0.25in;
+    margin: 0mm 25mm 0mm 0mm;
+
   }
 
-h3, p, h6, .unselect, a{
+h3, p, h6, .unselect, .items a, .button{
     color: #000;
 }
 
-h3 {
-    font-size: 24px;
+h3, .category {
+    font-size: 28px;
     line-height: 24px;
+    margin: 1%;
+    color: #000;
 }
 
-h6 {
-    font-size: 12px;
+h6, .sub-category {
+    font-size: 16px;
     line-height: 12px;
-    margin-top: 6px;
+    margin-left: 1%;
+    margin-right: 1%;
+    margin-bottom: 2.5%;
+    margin-top: 2.5%;
+    color: #000;
 }
 
-p {
-    font-size: 15px;
-    line-height: 24px;
-    margin-top: 12px;
-    margin-bottom: 12px;
+.items a, p {
+    font-size: 12px;
+    line-height: 16px;
+    margin-left: 1%;
+    margin-right: 1%;
+    margin-bottom: 1.5%;
+    margin-top: 1.5%;
+    font-style: normal;
+    break-inside: avoid-page;
+    color: #000;
 }
 
-.clickable {
+.language, .creativity, .gender, .clickable {
     color: #000;
 }
 
 a {
-    font-size: 12px;
+    font-size: 10px;
+    color: #000;
+    text-decoration: underline;
+    margin: 0%;
 }
 
 .unselect {
-    width: 50%;
-    height: 50%;
     position: relative;
-    margin-bottom: 0;
-    margin-left: 0.75in;
+    color: #000;
 }
-
 }

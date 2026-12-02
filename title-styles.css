@@ -103,6 +103,8 @@ p {
 [aria-current]:not([aria-current="false"]) {
   font-weight: bold;
   text-decoration: underline;
+  text-decoration-style: wavy;  
+  letter-spacing: 0.01lh;
 }
 
 
@@ -148,8 +150,8 @@ button {
 }
 
 a, .button {
-  font-family: "Rethink Sans", sans-serif;
-    font-size: 1.75vmin;
+    font-family: "Rethink Sans", sans-serif;
+    font-size: 1.5vmin;
     color: blue;
     line-height: 3vmin;
     text-align: center;
@@ -162,25 +164,20 @@ a, .button {
 }
 
 
-@media print {
-  @page { size: 80mm auto; }
+@page { size: US Letter portrait; 
+    margin:2cm}
 
-  html {
-    width: 8.5in !important;
-    height: auto !important;
-    display: block !important;
-    color: #000 !important;
-    background: #fff !important;
-    overflow: visible !important;
-  }
+@media print {
+@page { size: US Letter portrait; 
+    margin:2cm}
 
   body {
-    display: block !important;
-    position: static !important;
-    width: 7in !important;
+    content: "";
+    display: contents !important;
+    position: relative !important;
     color: #000 !important;
     background: #fff !important;
-    font-size: 12px !important;
+    margin: 0mm 25mm 0mm 0mm;
   }
 
 h3, p, .unselect, a{
